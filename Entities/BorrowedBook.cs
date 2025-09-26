@@ -2,9 +2,8 @@
 
 namespace HW12.Entities
 {
-    public class BorrowedBook
+    public class BorrowedBook : BaseEntity
     {
-        public int Id { get; set; } // کلید BorrowedBook
         public int BookId { get; set; }
         public Book Book { get; set; }
 
